@@ -23,3 +23,11 @@
 - Категорія `language`: `2` записи, `75` хв загалом, `45` хв залишку.
 - Запит `TYPESCRIPT`: `1` запис, `45` хв загалом, `45` хв залишку.
 - Обмеження `maxMinutes: 45`: `2` записи, `75` хв; `maxMinutes: 0`: `0` записів.
+
+## Лабораторна робота №3: Керування станом, валідація та операції CRUD
+Реалізовано повноцінне керування станом каталогу в пам'яті без мутацій вхідних даних:
+- `src/models/catalog-state.ts` — типізація стану застосунку (`CatalogState`) та чернетки форми (`ResourceDraft`).
+- `src/utils/validate-resource.ts` — валідація даних перед створенням і редагуванням ресурсів.
+- `src/state/resource-operations.ts` — чисті функції переходу стану (`createInitialState`, `saveResource`, `removeResource`, `toggleResource`).
+- `src/ui/resource-form.ts` — зчитування та заповнення HTML-форми (`readResourceForm`, `fillResourceForm`).
+- `src/main.ts`, `index.html`, `src/style.css` — інтерактивна форма додавання/редагування, перемикання завершеності, видалення та виведення повідомлень про помилки.
